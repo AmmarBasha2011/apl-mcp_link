@@ -1,0 +1,20 @@
+{
+  "name": "mcp_link",
+  "package": "mcp-link",
+  "version": "1.0.0",
+  "title": "مكتبة mcp_link للغة APL",
+  "description": "مكتبة mcp_link للغة APL. كلمات عربية للغة APL تلف حزمة mcp_link.",
+  "entry": "mcp_link_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mcp-link"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mcp_link"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mcp_link"
+}
